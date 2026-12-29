@@ -1,0 +1,142 @@
+# format: TIF-Delimited-Inventory-v0.1 (tab-separated, UTF-8, # header lines)
+# title: Third-party embeds and externally hosted items referenced in published bodies
+# note: kept as published in content/; listed here because they belong to other sites or services.
+# columns: wp_type, wp_id, date, kind, url
+# rows: 136
+wp_type	wp_id	date	kind	url
+post	19776	2025-07-02T22:51:49	iframe	https://www.youtube.com/embed/nEa0IkxQ9oA?feature=oembed
+post	19602	2025-05-16T01:03:01	iframe	https://www.youtube.com/embed/AwfA1wM8lx8?feature=oembed
+post	19602	2025-05-16T01:03:01	iframe	https://www.youtube.com/embed/_R4MGboQDDQ?feature=oembed
+post	19602	2025-05-16T01:03:01	iframe	https://www.youtube.com/embed/JDz2FV1KZgg?feature=oembed
+post	19602	2025-05-16T01:03:01	iframe	https://www.youtube.com/embed/v7ed_gI4uR8?feature=oembed
+post	19538	2025-04-22T19:39:57	iframe	https://www.youtube.com/embed/1XligrB0ekM?feature=oembed
+post	19426	2025-03-30T08:35:53	iframe	https://www.youtube.com/embed/9veJKEpHEKU?feature=oembed
+post	19426	2025-03-30T08:35:53	iframe	https://www.youtube.com/embed/6xytC6u2QoM?feature=oembed
+post	19426	2025-03-30T08:35:53	iframe	https://www.youtube.com/embed/TW_qu6Pnj3g?feature=oembed
+post	19426	2025-03-30T08:35:53	iframe	https://www.youtube.com/embed/ax4wtOTaX7o?feature=oembed
+post	19426	2025-03-30T08:35:53	iframe	https://www.youtube.com/embed/68bu0AeCHm8?feature=oembed
+post	19426	2025-03-30T08:35:53	iframe	https://www.youtube.com/embed/2M933egGfNg?feature=oembed
+post	19426	2025-03-30T08:35:53	iframe	https://www.youtube.com/embed/Uw8wIc99o-Q?feature=oembed
+post	19426	2025-03-30T08:35:53	iframe	https://www.youtube.com/embed/tLaUM2XbyJc?feature=oembed
+post	19426	2025-03-30T08:35:53	iframe	https://www.youtube.com/embed/MgTYAtnxzPM?feature=oembed
+post	19426	2025-03-30T08:35:53	iframe	https://www.youtube.com/embed/7aKewWHXXRE?feature=oembed
+post	19426	2025-03-30T08:35:53	iframe	https://www.youtube.com/embed/D06nZSb9u1E?feature=oembed
+post	19335	2025-02-24T00:26:40	iframe	https://www.youtube.com/embed/jPXbFeaZS6c?feature=oembed
+post	19299	2025-02-11T22:45:13	iframe	https://www.youtube.com/embed/DZWGycDptY0?feature=oembed
+post	19290	2025-02-08T01:09:54	external media/script	https://files.oaiusercontent.com/file-3PyjkFtJ3HgGUrfJNeJfER?se=2025-02-07T19%3A03%3A14Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3Dimage.png&sig=oW4elE7Oyhm3MHTJ2AzRNQIaoTYuAvlEYlfWY/lJjng%3D
+post	19290	2025-02-08T01:09:54	external media/script	https://files.oaiusercontent.com/file-NJ4dPMVXY61sBdFEAvf9RQ?se=2025-02-07T23%3A34%3A05Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3Dimage.png&sig=4X2T2AmS54jruwFSf3h4Q%2B60IWTMDqLI/BAWbW3EMO0%3D
+post	19226	2025-01-30T02:52:24	iframe	https://www.youtube.com/embed/Ddr27MxIQLg?feature=oembed
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1870791428663607296/HhUWJgwE_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1870791428663607296/HhUWJgwE_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1853631923731783680/feOetQwq_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1769430779845611520/lIgjSJGU_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1873445660936052736/LVhYkwUd_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1870791428663607296/HhUWJgwE_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1749340453970018304/DZOHx5gc_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1826267801675251712/0GCy0jyE_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1863607018214612992/rvfi6q-Y_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1874485247473242112/99S2HnEP_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1810959609349427203/xM0TgnvI_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1870791428663607296/HhUWJgwE_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1769430779845611520/lIgjSJGU_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1670905743619268609/pYItlWat_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1599993355089465344/R6Al_s_H_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1715665255857057792/r0-jjK3m_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1836818513094193152/DTgsWcCL_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1746619313081950208/oXihuZeh_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1870791428663607296/HhUWJgwE_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1769430779845611520/lIgjSJGU_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1515124606583152648/4bZaW28-_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1823815462313926657/5rm7okeo_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1858744931994791937/F4WAy5ip_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1443737943684763651/32WHA-kg_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1870791428663607296/HhUWJgwE_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1748789269949276161/PcVsAEz5_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1649696936461492225/0VmJm5e8_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1428874319791329281/eVZnJz9L_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1873002350102888494/sY_1hT6D_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1884472737952935936/eZDIwsmc_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1868983271633436674/nQ9-yek2_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1870791428663607296/HhUWJgwE_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1748789269949276161/PcVsAEz5_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1870791428663607296/HhUWJgwE_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1883600182165848064/-9LbG3md_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1521192459568660481/5oU8G0HX_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1877872068517081088/L2DCfwGW_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1870791428663607296/HhUWJgwE_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://ton.x.com/i/ton/data/grok-attachment/1884708069940113408
+post	19221	2025-01-29T21:36:28	external media/script	https://ton.x.com/i/ton/data/grok-attachment/1884708069940113408
+post	19221	2025-01-29T21:36:28	external media/script	https://ton.x.com/i/ton/data/grok-attachment/1884708072934776834
+post	19221	2025-01-29T21:36:28	external media/script	https://ton.x.com/i/ton/data/grok-attachment/1884708072934776834
+post	19221	2025-01-29T21:36:28	external media/script	https://ton.x.com/i/ton/data/grok-attachment/1884708075107434496
+post	19221	2025-01-29T21:36:28	external media/script	https://ton.x.com/i/ton/data/grok-attachment/1884708075107434496
+post	19221	2025-01-29T21:36:28	external media/script	https://ton.x.com/i/ton/data/grok-attachment/1884708077296926720
+post	19221	2025-01-29T21:36:28	external media/script	https://ton.x.com/i/ton/data/grok-attachment/1884708077296926720
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1870791428663607296/HhUWJgwE_normal.jpg
+post	19221	2025-01-29T21:36:28	external media/script	https://pbs.twimg.com/profile_images/1870791428663607296/HhUWJgwE_normal.jpg
+post	18694	2024-12-02T18:19:11	external media/script	https://www.google.com/s2/favicons?domain=https://www.marketwatch.com&sz=32
+post	18694	2024-12-02T18:19:11	external media/script	https://images.mktw.net/im-39783696?resize=500&size=1.5&width=1280
+post	18694	2024-12-02T18:19:11	external media/script	https://www.google.com/s2/favicons?domain=https://www.barrons.com&sz=32
+post	18694	2024-12-02T18:19:11	external media/script	https://images.barrons.com/im-43848556?resize=500&size=1.5
+post	18694	2024-12-02T18:19:11	external media/script	https://www.google.com/s2/favicons?domain=https://www.marketwatch.com&sz=32
+post	18694	2024-12-02T18:19:11	external media/script	https://images.mktw.net/im-02185701?resize=500&size=1.5&width=1280
+post	18536	2024-11-20T18:20:51	external media/script	https://www.google.com/s2/favicons?domain=https://www.jhelioviewer.org&sz=32
+post	18536	2024-11-20T18:20:51	external media/script	https://files.oaiusercontent.com/file-xNC1GacH5aSv7lZyaJPNOYRC?se=2024-11-20T15%3A10%3A47Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3Dimage.png&sig=M/GS0BKaA4rQ/1GQ8IowLkd2UOeHLBWj7K6xCYwzDP4%3D
+post	18314	2024-11-06T19:40:40	external media/script	https://www.google.com/s2/favicons?domain=https://www.canva.com&sz=128
+post	18314	2024-11-06T19:40:40	external media/script	https://www.google.com/s2/favicons?domain=https://color.adobe.com&sz=32
+post	18314	2024-11-06T19:40:40	external media/script	https://www.google.com/s2/favicons?domain=https://www.canva.com&sz=32
+post	18279	2024-11-05T07:30:33	external media/script	https://www.google.com/s2/favicons?domain=https://www.datacamp.com&sz=32
+post	18012	2024-10-15T17:54:59	iframe	https://www.youtube.com/embed/CiGa1-XL9Bg?feature=oembed
+post	17811	2024-10-02T23:40:45	iframe	https://www.youtube.com/embed/irS-vv16r0M?feature=oembed
+post	16636	2024-08-26T04:22:32	iframe	https://scitechdaily.com/revolutionary-quantum-compass-could-soon-make-gps-free-navigation-a-reality/embed/#?secret=2jqTOfYflT#?secret=1hl0t8LyUb
+post	14585	2024-04-13T17:24:41	image referenced from a private webmail draft attachment URL (not hosted on the site)	https://webmail.networksolutionsemail.com/appsuite/api/mail/compose/draft.6349ee59b3874c9394bb8c28cda8cdd3/attachments/9cdb0321cbf542e8b2e2a7248db1c437
+post	14420	2024-04-02T12:08:07	image referenced from a private webmail draft attachment URL (not hosted on the site)	https://webmail.networksolutionsemail.com/appsuite/api/mail/compose/draft.9fa4e0c553114d908a1f60b23d42eac3/attachments/0d3c8dda14ec460abe8fbbac5dd49925
+post	14420	2024-04-02T12:08:07	image referenced from a private webmail draft attachment URL (not hosted on the site)	https://webmail.networksolutionsemail.com/appsuite/api/mail/compose/draft.9fa4e0c553114d908a1f60b23d42eac3/attachments/792e2e33e2aa486eac24ff9a94f60122
+post	13929	2024-02-24T00:06:01	image referenced from a private webmail draft attachment URL (not hosted on the site)	https://webmail.networksolutionsemail.com/appsuite/api/mail/compose/draft.271e38d684564d8cad73ee13ef24b57f/attachments/ecc65d914b0242f88a2bd43a4a73ee2c
+post	13929	2024-02-24T00:06:01	image referenced from a private webmail draft attachment URL (not hosted on the site)	https://webmail.networksolutionsemail.com/appsuite/api/mail/compose/draft.271e38d684564d8cad73ee13ef24b57f/attachments/34750b203f134de6b9e476d50ac4a68b
+post	13849	2024-02-21T10:21:43	iframe	https://www.youtube.com/embed/KZ8G4VKoSpQ?feature=oembed
+post	13316	2024-01-14T01:47:20	iframe	https://www.youtube.com/embed/y39UKU7niRE?feature=oembed
+post	13305	2024-01-12T22:34:01	iframe	https://www.youtube.com/embed/k9O4Z-0_ouw?feature=oembed
+post	13305	2024-01-12T22:34:01	image referenced from a private webmail draft attachment URL (not hosted on the site)	https://webmail.networksolutionsemail.com/appsuite/api/mail/compose/draft.13525279bb0a49db889dfeb93e4db73c/attachments/2567bed38b594c00b720ef63838f1192
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/bip/APOwr82eoY-_xNFe-vL5Ssxq8DDI4HXNcrMupL_evks1rRtS9bQ5n5f8tnE2NtvRceMSaFIPPzP0pHb1P5Aeukm9_NyVaqcPvPhlHL6bubB5qNsSX-_S00j7Txc3Jd0xY1FS-0OR-NvSWFngTpm9P9jCkOFIllGyvbW-iQXIrg55HoNfSKaXLA=w250-h200-p
+post	10617	2023-07-25T15:45:09	external media/script	https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn:ANd9GcQDmQkoh9mOgKsNPMERnVSQ37VvpSzl5zeWYsrGU1TJqC_zdLyO62NE0s9RnbpM5dL6NS7C-WEzHXyV-f5f8OQY735J8vMFqkM1YTSlGzg
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/bip/APOwr83aSbgeyrGZ9KZt8xa3xPC9FqebSwAfv0JTbwtBUhHXKFlj2t6ngf-MKROgQEE0N5uoJUfnMCzurcVIR_eZWFZypNqXRC8gCsbE3vL7JTf9eSh5ZRIvpMlvMQflvaJe77SXSDDB64iqk4q1qyzlpAOdskj2=w250-h200-p
+post	10617	2023-07-25T15:45:09	external media/script	https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn:ANd9GcTbmYLyihdS7-6Re1EAyshkSuKgc1Jp1pJOrBJfEoStknCSFRNZh9AzvaWMtkQ703i7c3sNz5Ne-rfdqnxzSX6us_YjiAUU
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/bip/APOwr82k3YlcM9xZkMBNHZkVees6Ge-P2-DVUpHUA9J0CY2APQfbq-DQVkH_W8ENvH1deMWDjyqpm9lZ16SwVBbx6ulzTZoi1w8uU7rI6FMiH1s9rn2YVMlMPA=w250-h200-p
+post	10617	2023-07-25T15:45:09	external media/script	https://encrypted-tbn1.gstatic.com/favicon-tbn?q=tbn:ANd9GcTMsFo1JBJqOcua3hd3C3lviTxciERqUUfnybKiALgNpNjFvSFfGOyTxFSxd4iPnQgAtsV337KHQH1Ar6nypfyXXm05C7Jk
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/bip/APOwr82W8wLKdrXDKhrFQd1qJ6LSVRMceLPV8TBrF5YtPXHhPJbGRZWdc5mWPD_RgSsrvrU0wv-uvZqatZovZUl5GVoshZ1U3dvEGbKIPkm2k8gMBL2r7g_sb1AF03A=w250-h200-p
+post	10617	2023-07-25T15:45:09	external media/script	https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn:ANd9GcSfQVD4TH-Wy6RyWBzUwSi9FA6ohlszJft2HhrSINO0MBNsJifHhsTjzKHnTf8cQnTQTA52GZK4RW3Zhugccl7rYbM0MFcRDzrB-XrEWA
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10617	2023-07-25T15:45:09	external media/script	https://lh3.googleusercontent.com/a/AAcHTtfqPz31SF7fz-E28Kpx9EgZgHUYtBUtw9Rka_hA-vF_=s64-mo
+post	10542	2023-07-21T02:01:07	tweet/X embed (blockquote.twitter-tweet)	https://twitter.com/_TheSeaning/status/1682092733299564571
+post	10542	2023-07-21T02:01:07	external media/script	https://platform.twitter.com/widgets.js
+post	9744	2023-06-08T23:33:11	iframe	https://scitechdaily.com/lazarus-superconductivity-observed-rare-phenomenon-called-re-entrant-superconductivity/embed/#?secret=bmZbvfHHEw#?secret=3ggxB0oRfh
+post	9391	2023-05-14T11:08:20	iframe	https://www.youtube.com/embed/gjbh9RWlJFQ?feature=oembed
+post	7229	2023-01-13T02:29:31	image referenced from a private webmail draft attachment URL (not hosted on the site)	https://webmailb.networksolutionsemail.com/appsuite/api/mail/compose/5fd4fec921cb459792cea8fbf13a163e/attachments/f64bcbc96dbd40ffa948600fa968e179
+post	5556	2022-08-14T06:45:45	iframe	https://www.youtube.com/embed/JwNTwxgAJkM?feature=oembed
+post	3873	2022-05-14T19:17:38	iframe	https://www.youtube.com/embed/sCCGnxRoUr4?start=658&feature=oembed
+post	3873	2022-05-14T19:17:38	iframe	https://www.youtube.com/embed/NT0IzSUjEgA?feature=oembed
+post	3305	2022-03-24T12:11:13	image referenced from a private webmail draft attachment URL (not hosted on the site)	https://webmail.networksolutionsemail.com/appsuite/api/mail/compose/b8e5a006ff9449838a83fe4876d7f8e4/attachments/a1045d62ae38422284ca431b9d802e2e
+post	3180	2022-02-23T01:31:05	iframe	https://www.youtube.com/embed/MUdro-6u2Zg?feature=oembed
+post	2142	2021-08-06T12:28:31	iframe	https://www.youtube.com/embed/q_ADBlrIRsM?feature=oembed
+post	1899	2021-07-16T23:51:30	image referenced from a private webmail draft attachment URL (not hosted on the site)	https://webmail.networksolutionsemail.com/appsuite/api/mail/compose/033c91b3c90741b5bee4297f8e698094/attachments/0a179a399afa4de1b872d53709403932
+post	1789	2021-07-04T15:54:12	image referenced from a private webmail draft attachment URL (not hosted on the site)	https://webmail.networksolutionsemail.com/appsuite/api/mail/compose/dcd20e333db84b6586c876db5c0d7a1c/attachments/ee8308000b2847729900dc69ef9d34e9
+post	1395	2021-05-23T03:42:32	iframe	https://www.youtube.com/embed/pPEVKDOC9wQ?feature=oembed
+post	1202	2021-05-02T06:58:29	image referenced from a private webmail draft attachment URL (not hosted on the site)	https://webmail.networksolutionsemail.com/appsuite/api/mail/compose/8271ac5dce4a418c8c4772b7ed5d0de2/attachments/05bef8700c3442cdbf2d09c65e3ceab6
+post	1202	2021-05-02T06:58:29	image referenced from a private webmail draft attachment URL (not hosted on the site)	https://webmail.networksolutionsemail.com/appsuite/api/mail/compose/8271ac5dce4a418c8c4772b7ed5d0de2/attachments/0fb374bbdc1c4507926b8765cab69f13

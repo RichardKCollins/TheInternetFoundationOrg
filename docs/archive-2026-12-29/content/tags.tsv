@@ -1,0 +1,8 @@
+# format: TIF-Delimited-Inventory-v0.1 (tab-separated, UTF-8, # header lines)
+# title: Tags on theinternetfoundation.net
+# rows: 4
+id	name	slug	count	description	link
+5	GravityNotes	gravitynotes	0		https://theinternetfoundation.net/?tag=gravitynotes
+9	javascript	javascript	0		https://theinternetfoundation.net/?tag=javascript
+10	ser	ser	0		https://theinternetfoundation.net/?tag=ser
+11	format	format	0		https://theinternetfoundation.net/?tag=format

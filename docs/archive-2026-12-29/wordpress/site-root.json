@@ -1,0 +1,18 @@
+{
+  "name": "The Internet Foundation",
+  "description": "Solving Global Problems using the Internet",
+  "url": "https://theinternetfoundation.net",
+  "home": "https://theinternetfoundation.net",
+  "gmt_offset": "0",
+  "timezone_string": "",
+  "namespaces": [
+    "oembed/1.0",
+    "akismet/v1",
+    "wp/v2",
+    "wp-site-health/v1",
+    "wp-block-editor/v1",
+    "wp-abilities/v1"
+  ],
+  "site_logo": 0,
+  "site_icon": 0
+}

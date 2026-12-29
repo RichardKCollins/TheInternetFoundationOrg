@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	
+	>
+<channel>
+	<title>
+	Comments for The Internet Foundation	</title>
+	<atom:link href="/?feed=comments-rss2" rel="self" type="application/rss+xml" />
+	<link>https://theinternetfoundation.net</link>
+	<description>Solving Global Problems using the Internet</description>
+	<lastBuildDate>Mon, 05 Feb 2024 14:35:27 +0000</lastBuildDate>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.9.12</generator>
+	<item>
+		<title>
+		Comment on Updating a link on Hackaday.io for Low Cost, Time of flight, gravitational imaging arrays by de wilgen		</title>
+		<link>/?p=13275#comment-3448</link>
+
+		<dc:creator><![CDATA[de wilgen]]></dc:creator>
+		<pubDate>Mon, 05 Feb 2024 14:35:27 +0000</pubDate>
+		<guid isPermaLink="false">/?p=13275#comment-3448</guid>
+
+					<description><![CDATA[In reply to &lt;a href=&quot;/?p=13275#comment-3356&quot;&gt;Richard K Collins&lt;/a&gt;.
+
+Sorry Richard,
+
+this is all very hard to follow. 
+
+Vector tidal gravitational acceleration is linear? But it oscillates because of the position of the moon/sun? Otherwise it would go to zero, or increase indefinitely. 
+
+Can you talk / type to me like I&#039;m 5, or 13. No point in all this typing if it doesn&#039;t lead to understanding. 
+
+I like the idea of using the moon/sun/earth cycles to estimate expected gravity values. This may lead to an expected value of gravity at any position, height, mountain slope, on land or sea? From there you could chart deviations from this reference value (flat land, desert, no water in the subsurface?) as an indication of increases or decreases in density of the earth?
+
+As for arrays to judge gravity from a distance, I suppose its possible, just like seismic surveys. But that&#039;s a bit next level for me to comprehend at the moment, math wise and so on. Something about inverse modelling etc etc.]]></description>
+			<content:encoded><![CDATA[<p>In reply to <a href="/?p=13275#comment-3356">Richard K Collins</a>.</p>
+<p>Sorry Richard,</p>
+<p>this is all very hard to follow. </p>
+<p>Vector tidal gravitational acceleration is linear? But it oscillates because of the position of the moon/sun? Otherwise it would go to zero, or increase indefinitely. </p>
+<p>Can you talk / type to me like I&#8217;m 5, or 13. No point in all this typing if it doesn&#8217;t lead to understanding. </p>
+<p>I like the idea of using the moon/sun/earth cycles to estimate expected gravity values. This may lead to an expected value of gravity at any position, height, mountain slope, on land or sea? From there you could chart deviations from this reference value (flat land, desert, no water in the subsurface?) as an indication of increases or decreases in density of the earth?</p>
+<p>As for arrays to judge gravity from a distance, I suppose its possible, just like seismic surveys. But that&#8217;s a bit next level for me to comprehend at the moment, math wise and so on. Something about inverse modelling etc etc.</p>
+]]></content:encoded>
+		
+			</item>
+		<item>
+		<title>
+		Comment on Comment on &#8220;&#8221;Can we ever replace the gravitational force model with something more practical, so we control the forces?&#8221; by Richard K Collins		</title>
+		<link>/?p=3556#comment-3362</link>
+
+		<dc:creator><![CDATA[Richard K Collins]]></dc:creator>
+		<pubDate>Mon, 29 Jan 2024 12:38:06 +0000</pubDate>
+		<guid isPermaLink="false">/?p=3556#comment-3362</guid>
+
+					<description><![CDATA[In reply to &lt;a href=&quot;/?p=3556#comment-324&quot;&gt;David Butterworth&lt;/a&gt;.
+
+Yes, antimatter has gravitational mass, but you might want to look at how particles and antiparticles can bind. The opposite charge attract and the magnetic dipole moments start out with certain orientations. But when pairs meet they can bind magnetically and by Coulomb energy, if they also contain rotational and vibrational energy to balance. The interesting thing about proton antiproton and electron positron pairs is some of them can remain bound forever. And they are invisible to electromagnetic and magnetic sensor -- because they have no electric or magnetic fields.  Mass but no visible charge or magnetic moment is a good candidate for dark (invisible or undetectable by our current sensors) 
+
+Likewise, electron pairs and proton pairs can have magnetic dipole bonds that dominate at close distance. The same charge repulsion and attractive magnetic force do not require vibration and rotation - but those behaviors are not excluded. When electrons or protons bind ( any particles with permanent or transient magnetic moments) they form superconductors. I think that the gravitational potential field is primarily made of some kind of superfluids or supercritical field.
+
+ALL the fusion reactions use isotopes and intermediate species with exposed magnetic dipole moments. For what I call &quot;extended nuclear materials&quot; where polymerization of nuclear materials allows bound permanent materials -- those can be solved and modeled using the full nonlinear 3D wave equation (Dirac and Schrodinger solitons work for some things)  What is nice is that all the data is readily available now and rough solutions can be done using classical (engineering methods).  I am trying to design &quot;atomic fuels&quot; where electric and magnetic fields can be stored at gravitational energy densities. The field at the surface of the earth is about 370 Tesla and that corresponds to a gravitational field that peaks in the extreme ultraviolet and goes into soft x-ray and down to nanoHertz.  ]]></description>
+			<content:encoded><![CDATA[<p>In reply to <a href="/?p=3556#comment-324">David Butterworth</a>.</p>
+<p>Yes, antimatter has gravitational mass, but you might want to look at how particles and antiparticles can bind. The opposite charge attract and the magnetic dipole moments start out with certain orientations. But when pairs meet they can bind magnetically and by Coulomb energy, if they also contain rotational and vibrational energy to balance. The interesting thing about proton antiproton and electron positron pairs is some of them can remain bound forever. And they are invisible to electromagnetic and magnetic sensor &#8212; because they have no electric or magnetic fields.  Mass but no visible charge or magnetic moment is a good candidate for dark (invisible or undetectable by our current sensors) </p>
+<p>Likewise, electron pairs and proton pairs can have magnetic dipole bonds that dominate at close distance. The same charge repulsion and attractive magnetic force do not require vibration and rotation &#8211; but those behaviors are not excluded. When electrons or protons bind ( any particles with permanent or transient magnetic moments) they form superconductors. I think that the gravitational potential field is primarily made of some kind of superfluids or supercritical field.</p>
+<p>ALL the fusion reactions use isotopes and intermediate species with exposed magnetic dipole moments. For what I call &#8220;extended nuclear materials&#8221; where polymerization of nuclear materials allows bound permanent materials &#8212; those can be solved and modeled using the full nonlinear 3D wave equation (Dirac and Schrodinger solitons work for some things)  What is nice is that all the data is readily available now and rough solutions can be done using classical (engineering methods).  I am trying to design &#8220;atomic fuels&#8221; where electric and magnetic fields can be stored at gravitational energy densities. The field at the surface of the earth is about 370 Tesla and that corresponds to a gravitational field that peaks in the extreme ultraviolet and goes into soft x-ray and down to nanoHertz.  </p>
+]]></content:encoded>
+		
+			</item>
+		<item>
+		<title>
+		Comment on Thank you to Jonathan at Bangor University for Reference Image by Richard K Collins		</title>
+		<link>/?p=1474#comment-3361</link>
+
+		<dc:creator><![CDATA[Richard K Collins]]></dc:creator>
+		<pubDate>Mon, 29 Jan 2024 12:26:47 +0000</pubDate>
+		<guid isPermaLink="false">/?p=1474#comment-3361</guid>
+
+					<description><![CDATA[In reply to &lt;a href=&quot;/?p=1474#comment-1033&quot;&gt;Jonathan Roberts&lt;/a&gt;.
+
+I have been busy the last two years writing up 25 years of the Internet Foundation and many more years of gravitation and statistical mechanics.
+
+My brother, Clif, wrote a universal compiler that can parse and compile to native on all platforms (hardware not OS, he handles all the devices a machine level) - CollinsSoftware.com. We have had many discussions and arguments the last decade. I have been encouraging &quot;global open formats&quot; for computer languages, mathematical representations, videos, 3D, audio, arrays of sensors, AI core datasets, training sets, the internet, web sites, topic knowledge, and much more. Tokenizing and standardizing knowledge should give a multiplier to global access to knowledge of at least 200x and more likely 20,000x That has a sdirect impact on global GDP which is about 100 Trillion ($1E12) per year now and could grow to $1E16 in the rest of 2000-2100 in order to expand to the heliosphere.  That is not really replying to your comment, but since computer language and data standardization is critical, it is much on my mind. I would like to rewrite all of GitHub and many of the &quot;open development&quot; sites, because they are not in stand forms, so every user has to memorize and maintain countless substitutions and translations - thousands or more, where a few good ones accessible and affordable for all would do.]]></description>
+			<content:encoded><![CDATA[<p>In reply to <a href="/?p=1474#comment-1033">Jonathan Roberts</a>.</p>
+<p>I have been busy the last two years writing up 25 years of the Internet Foundation and many more years of gravitation and statistical mechanics.</p>
+<p>My brother, Clif, wrote a universal compiler that can parse and compile to native on all platforms (hardware not OS, he handles all the devices a machine level) &#8211; CollinsSoftware.com. We have had many discussions and arguments the last decade. I have been encouraging &#8220;global open formats&#8221; for computer languages, mathematical representations, videos, 3D, audio, arrays of sensors, AI core datasets, training sets, the internet, web sites, topic knowledge, and much more. Tokenizing and standardizing knowledge should give a multiplier to global access to knowledge of at least 200x and more likely 20,000x That has a sdirect impact on global GDP which is about 100 Trillion ($1E12) per year now and could grow to $1E16 in the rest of 2000-2100 in order to expand to the heliosphere.  That is not really replying to your comment, but since computer language and data standardization is critical, it is much on my mind. I would like to rewrite all of GitHub and many of the &#8220;open development&#8221; sites, because they are not in stand forms, so every user has to memorize and maintain countless substitutions and translations &#8211; thousands or more, where a few good ones accessible and affordable for all would do.</p>
+]]></content:encoded>
+		
+			</item>
+		<item>
+		<title>
+		Comment on Comment on Kaoru GreenEmerald &#8211; The Whole History of the Earth and Life by Richard K Collins		</title>
+		<link>/?p=2447#comment-3360</link>
+
+		<dc:creator><![CDATA[Richard K Collins]]></dc:creator>
+		<pubDate>Mon, 29 Jan 2024 12:06:30 +0000</pubDate>
+		<guid isPermaLink="false">/?p=2447#comment-3360</guid>
+
+					<description><![CDATA[In reply to &lt;a href=&quot;/?p=2447#comment-1164&quot;&gt;Alexander Mantey&lt;/a&gt;.
+
+Sorry to take so long to answer. Since I try to sample and survey all things on the Internet, it is way too much for one person.  I work 18 hour days 7 days a week and am fairly efficient, but I am getting tired and old. I cannot bring that picture to mind exactly. For the last 60 years I could just think of anything and see it clearly in my mind. Now it is getting hard to do that.  If the AIs will refined text to image and simulation and then 3D video back to text --which exactly reproduced the 3D video with subsequent text to 3D video -- that will be a useful step in tokenize and standardizing knowledge from vision (photo sensor arrays) and other sensor arrays.
+
+Knowing where and how to look at things can be the difference between seeing solutions or completely missing them. A human in today&#039;s chaotic world is bombarded with advertising and marketing and other groups urging them to buy or do things.  8 billion voices are difficult to follow. The human species evolved as individuals, pairs and small families and tribes. I am a bit tired to describe the whole of today&#039;s human systems and behaviors for groups from a few ten thousand to 8 Billion. I will say that &quot;global issues&quot; &quot;global opportunities&quot; and &quot;global systems fair to all&quot; is possible and desirable]]></description>
+			<content:encoded><![CDATA[<p>In reply to <a href="/?p=2447#comment-1164">Alexander Mantey</a>.</p>
+<p>Sorry to take so long to answer. Since I try to sample and survey all things on the Internet, it is way too much for one person.  I work 18 hour days 7 days a week and am fairly efficient, but I am getting tired and old. I cannot bring that picture to mind exactly. For the last 60 years I could just think of anything and see it clearly in my mind. Now it is getting hard to do that.  If the AIs will refined text to image and simulation and then 3D video back to text &#8211;which exactly reproduced the 3D video with subsequent text to 3D video &#8212; that will be a useful step in tokenize and standardizing knowledge from vision (photo sensor arrays) and other sensor arrays.</p>
+<p>Knowing where and how to look at things can be the difference between seeing solutions or completely missing them. A human in today&#8217;s chaotic world is bombarded with advertising and marketing and other groups urging them to buy or do things.  8 billion voices are difficult to follow. The human species evolved as individuals, pairs and small families and tribes. I am a bit tired to describe the whole of today&#8217;s human systems and behaviors for groups from a few ten thousand to 8 Billion. I will say that &#8220;global issues&#8221; &#8220;global opportunities&#8221; and &#8220;global systems fair to all&#8221; is possible and desirable</p>
+]]></content:encoded>
+		
+			</item>
+		<item>
+		<title>
+		Comment on Note on my Facebook page about gravitational energy density by Richard K Collins		</title>
+		<link>/?p=4753#comment-3359</link>
+
+		<dc:creator><![CDATA[Richard K Collins]]></dc:creator>
+		<pubDate>Mon, 29 Jan 2024 11:53:54 +0000</pubDate>
+		<guid isPermaLink="false">/?p=4753#comment-3359</guid>
+
+					<description><![CDATA[In reply to &lt;a href=&quot;/?p=4753#comment-1559&quot;&gt;Damian&lt;/a&gt;.
+
+Sorry for the very long time to reply. It is possible now to use particle beams and lasers to generate the required fields, and then modulate the gravitation (multipole) part of the signals to transmit losslessly through the earth. You generate modes that are not naturally occurring then there is nothing to absorb it. &quot;Through the earth communication&quot; should be possible and desirable.
+
+Since the &quot;gravitational&quot; signals are essentially multipole electromagnetic that can range from nanoHertz to ExaHertz (and outside that if needed), there is a lot of detecting and calibration needed. I think treating neutrinos as &quot;gravitational/electromagnetic multipoles&quot; will yield useful results.  Modulation using prime signals can be very unique and a good way to encrypt as well.  The fusion reactions are difficult because they are not modeling the full 3D magnetic dipole and multipole interactions classically. Even the Bremsstrahlung can be done classically. But I am pretty much exhausted and tired now. I think the relativistic drag and such can be modeled and fit to simpler classical models, or simply use statistical models like GPTs and just &quot;let the computer do it&quot;. There are a LOT of very smart people in the world - from 8 Billion humans. I hope to work on independent AIs that can be trained and certified for all human occupations.]]></description>
+			<content:encoded><![CDATA[<p>In reply to <a href="/?p=4753#comment-1559">Damian</a>.</p>
+<p>Sorry for the very long time to reply. It is possible now to use particle beams and lasers to generate the required fields, and then modulate the gravitation (multipole) part of the signals to transmit losslessly through the earth. You generate modes that are not naturally occurring then there is nothing to absorb it. &#8220;Through the earth communication&#8221; should be possible and desirable.</p>
+<p>Since the &#8220;gravitational&#8221; signals are essentially multipole electromagnetic that can range from nanoHertz to ExaHertz (and outside that if needed), there is a lot of detecting and calibration needed. I think treating neutrinos as &#8220;gravitational/electromagnetic multipoles&#8221; will yield useful results.  Modulation using prime signals can be very unique and a good way to encrypt as well.  The fusion reactions are difficult because they are not modeling the full 3D magnetic dipole and multipole interactions classically. Even the Bremsstrahlung can be done classically. But I am pretty much exhausted and tired now. I think the relativistic drag and such can be modeled and fit to simpler classical models, or simply use statistical models like GPTs and just &#8220;let the computer do it&#8221;. There are a LOT of very smart people in the world &#8211; from 8 Billion humans. I hope to work on independent AIs that can be trained and certified for all human occupations.</p>
+]]></content:encoded>
+		
+			</item>
+		<item>
+		<title>
+		Comment on Updating a link on Hackaday.io for Low Cost, Time of flight, gravitational imaging arrays by Richard K Collins		</title>
+		<link>/?p=13275#comment-3358</link>
+
+		<dc:creator><![CDATA[Richard K Collins]]></dc:creator>
+		<pubDate>Mon, 29 Jan 2024 11:40:44 +0000</pubDate>
+		<guid isPermaLink="false">/?p=13275#comment-3358</guid>
+
+					<description><![CDATA[In reply to &lt;a href=&quot;/?p=13275#comment-3222&quot;&gt;wilg&lt;/a&gt;.
+
+I have been working on the Internet Foundation every day for the last 25 (this is the 26th) years.  I am old and tired and have been fitting gravity into my spare time. I try to get data in a form I can use from many places. I tried to convince LIGO to share their sensor data that is now aimed to remove all earth based data and instead model it precisely, use that to monitor earthquake seismic waves in real time in 3D globally. But it is much easier to use MEMS, Bose Einstein, Quantum, Atom Interferometer, Mossbauer, electrochemical, atomic clock, tensor gravimeter and other sensors instead of kilometer sized single axis detectors.  Robert Forward had a lot to do with getting LIGO going, but I think they did not give him and Joe Weber sufficient help.  When someone makes a mistake, you help them, not rail deride and kick them.]]></description>
+			<content:encoded><![CDATA[<p>In reply to <a href="/?p=13275#comment-3222">wilg</a>.</p>
+<p>I have been working on the Internet Foundation every day for the last 25 (this is the 26th) years.  I am old and tired and have been fitting gravity into my spare time. I try to get data in a form I can use from many places. I tried to convince LIGO to share their sensor data that is now aimed to remove all earth based data and instead model it precisely, use that to monitor earthquake seismic waves in real time in 3D globally. But it is much easier to use MEMS, Bose Einstein, Quantum, Atom Interferometer, Mossbauer, electrochemical, atomic clock, tensor gravimeter and other sensors instead of kilometer sized single axis detectors.  Robert Forward had a lot to do with getting LIGO going, but I think they did not give him and Joe Weber sufficient help.  When someone makes a mistake, you help them, not rail deride and kick them.</p>
+]]></content:encoded>
+		
+			</item>
+		<item>
+		<title>
+		Comment on Updating a link on Hackaday.io for Low Cost, Time of flight, gravitational imaging arrays by Richard K Collins		</title>
+		<link>/?p=13275#comment-3357</link>
+
+		<dc:creator><![CDATA[Richard K Collins]]></dc:creator>
+		<pubDate>Mon, 29 Jan 2024 11:31:32 +0000</pubDate>
+		<guid isPermaLink="false">/?p=13275#comment-3357</guid>
+
+					<description><![CDATA[In reply to &lt;a href=&quot;/?p=13275#comment-3223&quot;&gt;de wilgen&lt;/a&gt;.
+
+I wrote an answer and forgot to save.  The MEMS can be calibrated using the sun moon vector tidal signal which is a LARGE signal. That set it continuously (every hour, every ten minutes, every day) and locks to the sun and moon. When I wanted to use the whole array of superconducting gravimeters as a single instrument to measure the speed of gravity - the stations were all having to be individually calibrated. A Linear regression is all that is needed to calibrate each axis against the sun and moon signal. That is ONLY dependent on the JPL Horizons system model - needs position of the sun and moon and earth over time, the position of the station, the rate of rotation of the earth, GM for sun moon earth.  I used WGS84 ellipsoid and (in the most recent version) used browser based Javascript to do the linear regressions. it works for broadband three axis seismometer - ALL THREE AXES. So that locks things down even more. It is possible to solve for the orientation of the sensor, if that this not known, so not only could a MEMS gravimeter be low cost, it would solve for position of the gravimeter and its orientation in absolute space (earth center coordinate or North East Vertical at the station location. That works under the ocean, inside case and shielded facilities and vessels.  I call it &quot;gravitational GPS/GNSS&quot; and &quot;gravitational compass&quot;. There are limitations with cheap tools, but there are time of flight gravitational methods now.  For gravitational imaging with arrays, time of flight passive correlation imaging -- record at Gsps (Giga samples per second) and Tsps (Tera sps) and then correlate the array to focus on specific voxels. I want to do that for the core-mantel boundary and under active and older volcanoes. Also 3D imaging the whole atmosphere and oceans since one can solve for temperature, density and velocity.]]></description>
+			<content:encoded><![CDATA[<p>In reply to <a href="/?p=13275#comment-3223">de wilgen</a>.</p>
+<p>I wrote an answer and forgot to save.  The MEMS can be calibrated using the sun moon vector tidal signal which is a LARGE signal. That set it continuously (every hour, every ten minutes, every day) and locks to the sun and moon. When I wanted to use the whole array of superconducting gravimeters as a single instrument to measure the speed of gravity &#8211; the stations were all having to be individually calibrated. A Linear regression is all that is needed to calibrate each axis against the sun and moon signal. That is ONLY dependent on the JPL Horizons system model &#8211; needs position of the sun and moon and earth over time, the position of the station, the rate of rotation of the earth, GM for sun moon earth.  I used WGS84 ellipsoid and (in the most recent version) used browser based Javascript to do the linear regressions. it works for broadband three axis seismometer &#8211; ALL THREE AXES. So that locks things down even more. It is possible to solve for the orientation of the sensor, if that this not known, so not only could a MEMS gravimeter be low cost, it would solve for position of the gravimeter and its orientation in absolute space (earth center coordinate or North East Vertical at the station location. That works under the ocean, inside case and shielded facilities and vessels.  I call it &#8220;gravitational GPS/GNSS&#8221; and &#8220;gravitational compass&#8221;. There are limitations with cheap tools, but there are time of flight gravitational methods now.  For gravitational imaging with arrays, time of flight passive correlation imaging &#8212; record at Gsps (Giga samples per second) and Tsps (Tera sps) and then correlate the array to focus on specific voxels. I want to do that for the core-mantel boundary and under active and older volcanoes. Also 3D imaging the whole atmosphere and oceans since one can solve for temperature, density and velocity.</p>
+]]></content:encoded>
+		
+			</item>
+		<item>
+		<title>
+		Comment on Updating a link on Hackaday.io for Low Cost, Time of flight, gravitational imaging arrays by Richard K Collins		</title>
+		<link>/?p=13275#comment-3356</link>
+
+		<dc:creator><![CDATA[Richard K Collins]]></dc:creator>
+		<pubDate>Mon, 29 Jan 2024 11:10:51 +0000</pubDate>
+		<guid isPermaLink="false">/?p=13275#comment-3356</guid>
+
+					<description><![CDATA[In reply to &lt;a href=&quot;/?p=13275#comment-3225&quot;&gt;de wilgen&lt;/a&gt;.
+
+I started studying gravitational energy density because Joe Weber told me to follow what his collaborator, Robert Lull Forward, was doing. Joe Weber used piezo sensors, which I was already familiar with then (1978). I knew his electronics and computer processing was not sensitive enough and not enough data to do what he wanted (to use it for gravity based communication systems with 3D and phase encoded fields).
+
+February 8, 1967: Joseph Weber submits first gravitational wave paper to PRL
+https://www.aps.org/publications/apsnews/202002/history.cfm
+
+Here is Joe Weber in his lab as I remember him - you can see the piezo sensors he is working on, and the kind of amplifiers and signal recording he was doing in the background. I worked in a biology lab in 1968 to measure electrophysiology of hydra, so I was very familiar with operational amplifiers small voltage time series, recording data and then plotting and analyzing (10 years before I met Joe Weber and he gave me a tour of his lab)
+/?p=144
+
+Rober Lull Forward - it does not mention that he showed how to calibrate gravitational detectors with lab based gravitational sources, which can be as simple as masses on a turntable. There are detector sensitive enough to measure the speed of gravity now using those small signals. I also worked out how the use cars and trucks on the highway, or larger masses, or ocean surf waves as conventient sources for gravitational wave. I was working at the time with Steve Klosko at Wolfe Research and Development to use satellite orbital analysis, satellite altimetry, radar and lazer tracking of satellites (and to target them) to model the spherical harmonic representation of the earths gravity field.  
+
+When I saw Roberts dipoles and description of how changes in the gravitational potential at the masses diffuses (at the speed of light) to the detectors, and then the detector measure the time variation of the gradient of the potential - it was instantly clear how to use those.  About 20+ years ago, I used the superconducting gravimeters and confirmed the speed of gravity, and also came to understand that gravity was diffusing and most of the gravitational potential was already in place, and only a little needed for updating. For three axis seismometers used to measure acceleration (g = dv/dt) in three axes -- the vector tidal gravitional acceleration at a station is linear in all three axes. So only 6 numbers (an offset and multiplier) for each of the 3 axes, is needed.  Since then in recent years I know know that the speed of light and gravity are identical because they are part of one underlying potential field and most &quot;gravity&quot; is just electric, magnetic and electrodynamic fields from multipole sources.  I am checking the LWIR, XUV and soft x-ray parts for see where tight encoded beams of multipole radiation can be generated, and I am fairly certain that &quot;neutrinos&quot; can be modeled as complex path conserving solitons.
+
+My original passion was chemical imaging - now I am looking how to calculate gravitational variations in G because of the materials of experiments for big B and other things. It is isotope dependent. But for everyday levitation and control of fields to move and compress and shear things -- ordinary induction -- with complex circuits and sources and new materials - is &quot;Let the AIs do it, and force the AIs to memorize the methods exactly and show their work&quot; So I am trying to work out how to lift the SpaceX and Indian and other payloads to mission orbits and velocities -- using ground based field generations of sufficient power. It took me most of my life and the last 25 years of the Internet Foundation to learn how to standardize ALL human knowledge so it can all be done on the computer - so any one person or group can pose complex problems and work then out to &quot;digital twin&quot; precision, indistinquishable from &quot;real&quot;.
+
+https://en.wikipedia.org/wiki/Robert_L._Forward]]></description>
+			<content:encoded><![CDATA[<p>In reply to <a href="/?p=13275#comment-3225">de wilgen</a>.</p>
+<p>I started studying gravitational energy density because Joe Weber told me to follow what his collaborator, Robert Lull Forward, was doing. Joe Weber used piezo sensors, which I was already familiar with then (1978). I knew his electronics and computer processing was not sensitive enough and not enough data to do what he wanted (to use it for gravity based communication systems with 3D and phase encoded fields).</p>
+<p>February 8, 1967: Joseph Weber submits first gravitational wave paper to PRL<br />
+<a href="https://www.aps.org/publications/apsnews/202002/history.cfm" rel="nofollow ugc">https://www.aps.org/publications/apsnews/202002/history.cfm</a></p>
+<p>Here is Joe Weber in his lab as I remember him &#8211; you can see the piezo sensors he is working on, and the kind of amplifiers and signal recording he was doing in the background. I worked in a biology lab in 1968 to measure electrophysiology of hydra, so I was very familiar with operational amplifiers small voltage time series, recording data and then plotting and analyzing (10 years before I met Joe Weber and he gave me a tour of his lab)<br />
+/?p=144</p>
+<p>Rober Lull Forward &#8211; it does not mention that he showed how to calibrate gravitational detectors with lab based gravitational sources, which can be as simple as masses on a turntable. There are detector sensitive enough to measure the speed of gravity now using those small signals. I also worked out how the use cars and trucks on the highway, or larger masses, or ocean surf waves as conventient sources for gravitational wave. I was working at the time with Steve Klosko at Wolfe Research and Development to use satellite orbital analysis, satellite altimetry, radar and lazer tracking of satellites (and to target them) to model the spherical harmonic representation of the earths gravity field.  </p>
+<p>When I saw Roberts dipoles and description of how changes in the gravitational potential at the masses diffuses (at the speed of light) to the detectors, and then the detector measure the time variation of the gradient of the potential &#8211; it was instantly clear how to use those.  About 20+ years ago, I used the superconducting gravimeters and confirmed the speed of gravity, and also came to understand that gravity was diffusing and most of the gravitational potential was already in place, and only a little needed for updating. For three axis seismometers used to measure acceleration (g = dv/dt) in three axes &#8212; the vector tidal gravitional acceleration at a station is linear in all three axes. So only 6 numbers (an offset and multiplier) for each of the 3 axes, is needed.  Since then in recent years I know know that the speed of light and gravity are identical because they are part of one underlying potential field and most &#8220;gravity&#8221; is just electric, magnetic and electrodynamic fields from multipole sources.  I am checking the LWIR, XUV and soft x-ray parts for see where tight encoded beams of multipole radiation can be generated, and I am fairly certain that &#8220;neutrinos&#8221; can be modeled as complex path conserving solitons.</p>
+<p>My original passion was chemical imaging &#8211; now I am looking how to calculate gravitational variations in G because of the materials of experiments for big B and other things. It is isotope dependent. But for everyday levitation and control of fields to move and compress and shear things &#8212; ordinary induction &#8212; with complex circuits and sources and new materials &#8211; is &#8220;Let the AIs do it, and force the AIs to memorize the methods exactly and show their work&#8221; So I am trying to work out how to lift the SpaceX and Indian and other payloads to mission orbits and velocities &#8212; using ground based field generations of sufficient power. It took me most of my life and the last 25 years of the Internet Foundation to learn how to standardize ALL human knowledge so it can all be done on the computer &#8211; so any one person or group can pose complex problems and work then out to &#8220;digital twin&#8221; precision, indistinquishable from &#8220;real&#8221;.</p>
+<p><a href="https://en.wikipedia.org/wiki/Robert_L._Forward" rel="nofollow ugc">https://en.wikipedia.org/wiki/Robert_L._Forward</a></p>
+]]></content:encoded>
+		
+			</item>
+		<item>
+		<title>
+		Comment on Updating a link on Hackaday.io for Low Cost, Time of flight, gravitational imaging arrays by Richard K Collins		</title>
+		<link>/?p=13275#comment-3347</link>
+
+		<dc:creator><![CDATA[Richard K Collins]]></dc:creator>
+		<pubDate>Mon, 29 Jan 2024 10:31:02 +0000</pubDate>
+		<guid isPermaLink="false">/?p=13275#comment-3347</guid>
+
+					<description><![CDATA[In reply to &lt;a href=&quot;/?p=13275#comment-3224&quot;&gt;de wilgen&lt;/a&gt;.
+
+Prisms and gratings are the usual ways to create a rainbow starting from a mixture of colors.  A visible spectrum.
+
+But there are countless frequency specific filters, reflecting surfaces and more patterns. Instead focus on what you want to do, and then keep at it.
+
+&quot;unstable&quot; systems like magnetic levitation can be made stable with faster feedback. An infinite speed robot can balance a large mass balanced on a stick, even it it is unstable. Kids do this all the time balancing a broom on their hand.  There are robots that do it, to walk upright.]]></description>
+			<content:encoded><![CDATA[<p>In reply to <a href="/?p=13275#comment-3224">de wilgen</a>.</p>
+<p>Prisms and gratings are the usual ways to create a rainbow starting from a mixture of colors.  A visible spectrum.</p>
+<p>But there are countless frequency specific filters, reflecting surfaces and more patterns. Instead focus on what you want to do, and then keep at it.</p>
+<p>&#8220;unstable&#8221; systems like magnetic levitation can be made stable with faster feedback. An infinite speed robot can balance a large mass balanced on a stick, even it it is unstable. Kids do this all the time balancing a broom on their hand.  There are robots that do it, to walk upright.</p>
+]]></content:encoded>
+		
+			</item>
+		<item>
+		<title>
+		Comment on Every day gravity is Newtonian, and gets more interesting at higher sampling rates by Richard K Collins		</title>
+		<link>/?p=13090#comment-3335</link>
+
+		<dc:creator><![CDATA[Richard K Collins]]></dc:creator>
+		<pubDate>Mon, 29 Jan 2024 07:37:24 +0000</pubDate>
+		<guid isPermaLink="false">/?p=13090#comment-3335</guid>
+
+					<description><![CDATA[In reply to &lt;a href=&quot;/?p=13090#comment-3221&quot;&gt;de wilgen&lt;/a&gt;.
+
+I have been working about 18 hours a day, 7 days a week for most of the last 25 years of the Internet Foundation. Just now I worked from 6 am to midnight yeaterday, slept an hour and now working at 1 am.  There are many things I would like to do.  
+A zero force spring can be made with sensitive amplifiers and Analog to Digital Converters (ADCs) with fast sampling rates. Take the Fourier transform and look at the low frequencies or simply run FFTs many times a second and use the slowly varying parts. Software Defined Radios are improving in bit depth and sampling rate. All detectors and methods still require getting your hands dirty with data and data storage and computing.  You can use &quot;null methods&quot; and keep a pendulum or mass still, using the control signals for follow the forces it faces.]]></description>
+			<content:encoded><![CDATA[<p>In reply to <a href="/?p=13090#comment-3221">de wilgen</a>.</p>
+<p>I have been working about 18 hours a day, 7 days a week for most of the last 25 years of the Internet Foundation. Just now I worked from 6 am to midnight yeaterday, slept an hour and now working at 1 am.  There are many things I would like to do.<br />
+A zero force spring can be made with sensitive amplifiers and Analog to Digital Converters (ADCs) with fast sampling rates. Take the Fourier transform and look at the low frequencies or simply run FFTs many times a second and use the slowly varying parts. Software Defined Radios are improving in bit depth and sampling rate. All detectors and methods still require getting your hands dirty with data and data storage and computing.  You can use &#8220;null methods&#8221; and keep a pendulum or mass still, using the control signals for follow the forces it faces.</p>
+]]></content:encoded>
+		
+			</item>
+	</channel>
+</rss>

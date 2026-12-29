@@ -1,0 +1,44 @@
+{
+  "posts": {
+    "x_wp_total": "1355",
+    "x_wp_totalpages": "14",
+    "items_returned": 1355,
+    "pages_fetched": 14
+  },
+  "pages": {
+    "x_wp_total": "8",
+    "x_wp_totalpages": "1",
+    "items_returned": 8,
+    "pages_fetched": 1
+  },
+  "media": {
+    "x_wp_total": "108",
+    "x_wp_totalpages": "2",
+    "items_returned": 60,
+    "pages_fetched": 2
+  },
+  "categories": {
+    "x_wp_total": "74",
+    "x_wp_totalpages": "1",
+    "items_returned": 74,
+    "pages_fetched": 1
+  },
+  "tags": {
+    "x_wp_total": "4",
+    "x_wp_totalpages": "1",
+    "items_returned": 4,
+    "pages_fetched": 1
+  },
+  "users": {
+    "x_wp_total": "2",
+    "x_wp_totalpages": "1",
+    "items_returned": 2,
+    "pages_fetched": 1
+  },
+  "comments": {
+    "x_wp_total": "33",
+    "x_wp_totalpages": "1",
+    "items_returned": 31,
+    "pages_fetched": 1
+  }
+}

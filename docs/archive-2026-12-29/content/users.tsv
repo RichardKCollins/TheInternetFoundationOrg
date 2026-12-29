@@ -1,0 +1,6 @@
+# format: TIF-Delimited-Inventory-v0.1 (tab-separated, UTF-8, # header lines)
+# title: Public author display names on theinternetfoundation.net (avatar URLs omitted)
+# rows: 2
+id	display_name	slug	url	description
+1	Benjamin Collins	kion_admin	https://dashgl.com	
+2	Richard K Collins	richard_admin	http://theinternetfoundation.net	The Internet Foundation  Internet policies, global issues, global open lossless data, global open collaboration
